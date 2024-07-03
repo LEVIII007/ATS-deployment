@@ -1,3 +1,4 @@
+import utils.session
 import os
 import base64
 from flask import Flask, request, jsonify, session
